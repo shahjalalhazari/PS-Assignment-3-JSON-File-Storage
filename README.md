@@ -31,7 +31,7 @@ Build two REST API endpoints using Node.js and Express - that return product dat
 ### GET A SINGLE PRODUCT
 
 ```http
-  GET /api/proudct/${id}
+  GET /api/proudcts/${id}
 ```
 #### Example Outputs:
 
